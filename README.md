@@ -1,4 +1,4 @@
-# Boudaoud_hala
+# Boudaoud-hala
 Personal developer portfolio and programming journey 
 
 👋 Hi, I'm Hala Boudaoud

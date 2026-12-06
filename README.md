@@ -1,9 +1,4 @@
-# Boudaoud-hala
-Personal developer portfolio and programming journey 
-
-👋 Hi, I'm Hala Boudaoud
-
-💻 Computer Science Student | Aspiring Software Developer
+<!-- HEADER --><div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:102A56,100:2563EB&height=180&section=header&text=HALA%20BOUDDAOUD&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45&desc=Computer%20Science%20Student%20%7C%20Aspiring%20Software%20Developer&descSize=15&descAlignY=70" width="100%"/></div>👩‍💻 About Me
 
 Welcome to my GitHub profile!
 
@@ -15,30 +10,28 @@ I enjoy learning new technologies, developing projects, and improving my program
 
 🚀 Technologies & Tools
 
-Programming Languages
+💻 Programming Languages
 
-- Python
-- java
-- JavaScript
+"Python" (https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB)
 
-Web Development
+🌐 Web Development
 
-- HTML
-- CSS
-- JavaScript
-- Flask
+"HTML5" (https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26)
+"CSS3" (https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6)
+"Flask" (https://img.shields.io/badge/Flask-0D1117?style=for-the-badge&logo=flask&logoColor=FFFFFF)
 
-Tools
+🛠️ Tools
 
-- Git & GitHub
-- VS Code
+"Git" (https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
+"GitHub" (https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF)
+"VS Code" (https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
 
 ---
 
 🌱 Currently Learning
 
-- Advanced Web Development
 - Backend Development
+- Software Engineering
 - Artificial Intelligence
 
 ---
@@ -52,11 +45,11 @@ Tools
 
 ---
 
-📫 Let's Connect!
+📫 Let's Connect
 
-- GitHub: "@Boudaoud-hala" (https://github.com/Boudaoud-hala)
-- email: boudaoudhala6@gmail.com
+- GitHub:  (https://github.com/Boudaoud-hala)
+- Email: boudaoudhala6@gmail.com
 
 ---
 
-⭐️ Learning, building, and growing every day.
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,100:1D4ED8&height=70&section=footer&text=Learning%20%E2%80%A2%20Building%20%E2%80%A2%20Growing&fontSize=18&fontColor=FFFFFF" width="100%"/></div>

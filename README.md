@@ -3,10 +3,6 @@
 
 <div align="center">
 
-# 👩‍💻 Hala Boudaoud
-
-### Computer Science Student | Aspiring Software Developer
-
 Welcome to my GitHub profile!
 
 </div>

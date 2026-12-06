@@ -1,5 +1,4 @@
-<!-- HEADER --><div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:102A56,100:2563EB&height=180&section=header&text=HALA%20BOUDAOUD&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45&desc=Computer%20Science%20Student%20%7C%20Aspiring%20Software%20Developer&descSize=15&descAlignY=70" width="100%"/></div>👩‍💻 About Me
-
+<!-- HEADER --><div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:102A56,100:2563EB&height=180&section=header&text=HALA%20BOUDAOUD&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45&desc=Computer%20Science%20Student%20%7C%20Aspiring%20Software%20Developer&descSize=15&descAlignY=70" width="100%"/></div>
 
 <div align="center">
 
